@@ -65,6 +65,6 @@ public class Microbe {
     @Override
     public String toString() {
         String state = alive ? "alive" : "dead";
-        return name + " | " + species + " | gen " + generation + " | energy" + energy + " | size " + size + " | " + state;
+        return name + " | " + species + " | gen " + generation + " | energy " + energy + " | size " + size + " | " + state;
     }
 }
