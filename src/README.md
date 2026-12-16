@@ -6,16 +6,12 @@ The Java program which simulates a colony of microbes living in a Petri dish. Ea
 To compile and run the project from the root directory of the repository. 
 Execute `javac -d out src/*.java` to compile all source files into the 'out' folder. Then run `java -cp out Main` for the simulation. And use `java -cp out PetriTests`to verify all unit test.
 # 3 Screenshots
-Main output:
-![Main 1](docs/screenshots/main-1.png)
-![Main 2](docs/screenshots/main-2.png)
-![Main 3](docs/screenshots/main-3.png)
-![Main 4](docs/screenshots/main-4.png)
-
-Tests:
-![Tests](docs/screenshots/tests.png)
-
-Class diagram: ![Classes](docs/classes.png)
+![Main output 1](docs/screenshots/main-output-1.png)
+![Main output 2](docs/screenshots/main-output-2.png)
+![Main output 3](docs/screenshots/main-output-3.png)
+![Main output 4](docs/screenshots/main-output-4.png)
+![Tests](docs/screenshots/test.png)
+![Class diagram](docs/classes.png)
 
 # 4
 There are no setters for `species`, `energy` and `generation`, because these fields must not be changed from outside after the microbe is created.
